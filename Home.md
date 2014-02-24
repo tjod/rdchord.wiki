@@ -1,1 +1,1 @@
-Welcome to the rdchord wiki!
+rdchord is a PostgreSQL extension using [CHORD](http://www.gnova.com/software.html) (Chemical Objects in a Relational Database) and [rdkit](http://rdkit.org).  It uses the plpython language to allow the efficient storage and searching of chemical structures.
