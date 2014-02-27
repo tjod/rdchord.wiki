@@ -2,7 +2,7 @@ There are many ways of using rdchord within PostgreSQL.  Most of them require a
 bit of processing of chemical structure data to pre-compute molecule objects
 and fingerprints.  This will enable all the rdchord functionality and speed up
 processing.
-###Create rdmol column on your structure table
+###Create rdmol and fingerprint columns in your structure table
 A specific column is required in any table that is intended for use with rdchord.  This is
 simply a column of the [bytea](http://www.postgresql.org/docs/9.2/static/datatype-binary.html) type.
 Fingerprints use the [varbit](http://www.postgresql.org/docs/9.2/static/datatype-bit.html) data type.
