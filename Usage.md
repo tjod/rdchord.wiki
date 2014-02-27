@@ -1,6 +1,6 @@
 There are many ways of using rdchord within PostgreSQL.  Most of them require a
 bit of processing of chemical structure data to pre-compute molecule objects
-and fingerprints.  This will enable all the rdchord functionality and speed up
+and fingerprints.  This will enable all the [rdchord functionality](Functions) and speed up
 processing.
 ###Simple use of functions
 Once the rdkit.* extension functions are installed, the following commands may help
