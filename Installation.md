@@ -33,21 +33,20 @@ or if you compile postgres yourself, use the --with-python option.
 $ bash makedb
 ```
 will create a database called rdchord and install the rdkit.* SQL functions there.
-You can install the functions into an existing database (your-db).
+If the following works, success!
 ```
-$ bash installdb your-db
-```
-Now, you should be able to connect to rdchord or your-db and do something like:
-```
-$ psql your-db
-select rdkit.cansmiles(rdkit.rdmol('c1ccccc1C(=O)NC'));
-```
-and get the result
-```
+$ psql rdchord
 rdchord=# select rdkit.cansmiles(rdkit.rdmol('c1ccccc1C(=O)NC'));
      cansmiles
  -----------------
   CNC(=O)c1ccccc1
  (1 row)
 ```
+You can install the functions into an existing database (your-db).
+```
+$ bash installdb your-db
+```
+Now, you should be able to connect to rdchord or your-db with the rdkit.*
+extension functions installed.
+You can learn more about how to [use][Usage] these functions.
 
