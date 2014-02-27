@@ -1,4 +1,11 @@
-Funnction           | Returns                    | Input Arguments                                       | Description
+These are the functions that comprise the rdchord extension to PostgreSQL.  They
+typically reside in the rdkit schema and are called as in this example:
+```
+Select rdkit.cansmiles (rdkit.rdmol('BrCOCc1ccc(F)cc1'));
+'''
+
+
+Function            | Returns                    | Input Arguments                                       | Description
 --------------------|----------------------------|-------------------------------------------------------|------------------------------------
  contains           | boolean                    | bit, bit                                              | return true if first bit string contain all the bits of second
  count_matches      | integer                    | rdmol bytea, sma text                                 | return number of times input binary rdmol in arg#1 matches input smarts in arg#2
