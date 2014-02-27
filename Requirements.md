@@ -1,7 +1,7 @@
 rdchord requires the following:
 
 A linux system running
-* PostgreSQL 9 with plpython installed
+* [PostgreSQL 9](http://www.postgresql.org/) with [plpython](http://www.postgresql.org/docs/9.2/static/plpython.html)installed
 * rdkit with python scripting installed
 <br>In order to use rdchord and the rdkit.* functions, you must have the rdkit/python scripting language installed.
 There is documentation about how to do this at http://rdkit.org/.
