@@ -3,6 +3,7 @@ table of average atomic weights.  The function consists solely of the following 
 ```Select sum(atomic_weight*rdkit.count_matches(rdkit.rdmol('BrCOCc1ccc(F)cc1'),atomic_smarts))
    from amw;
 ```
+
 1. The rdkit.rdmol call parses the input smiles into a rdmol
 2. The rdkit.count matches uses the atomic_smarts column of the amw table to return how many of each type of atom occurs in the structure.
 3. The (built-in)sum aggregate function sums up the average atomic weights stored in the atomic_weight column of the amw table.
