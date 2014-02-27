@@ -48,5 +48,5 @@ $ bash installdb your-db
 ```
 Now, you should be able to connect to rdchord or your-db with the rdkit.*
 extension functions installed.
-You can learn more about how to [use][Usage] these functions.
+You can learn more about how to [use](Usage) these functions.
 
