@@ -1,0 +1,2 @@
+There are two set of functions that make up the rdchord extension.  The first set uses rdkit
+to process structures, create fingerprints, output molfiles, etc.  These [rdkit functions](rdkit Functions) typically reside in the rdkit schema.  The other [public functions](public Functions) resides in the public schema.
