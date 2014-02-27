@@ -7,11 +7,17 @@ Once the rdkit.* extension functions are installed, the following commands may h
 you familiarize yourself with the functions.  
 ```
 $ psql rdchord
-rdchord=> Select rdkit.cansmiles(rdkit.rdmol('c1ccccc1CC=O'));
-  cansmiles   
---------------
- O=CCc1ccccc1
+rdchord=> With test as ( Select rdkit.rdmol('O=CCc1ccccc1C') )
+ Select rdkit.cansmiles(rdmol), rdkit.inchi(rdmol),
+        rdkit.matches(rdmol, 'C=O'),
+        rdkit.count_matches(rdmol, 'c'),
+        rdkit.list_matches(rdmol, 'cC', 0)
+ from test;
+   cansmiles   |                          inchi                          | matches | count_matches | list_matches  
+---------------+---------------------------------------------------------+---------+---------------+---------------
+ Cc1ccccc1CC=O | InChI=1S/C9H10O/c1-8-4-2-3-5-9(8)6-7-10/h2-5,7H,6H2,1H3 | t       |             6 | {{3,2},{8,9}}
 (1 row)
+
 ```
 
 ###Create rdmol and fingerprint columns in your structure table
