@@ -2,6 +2,7 @@ In order to install rdchord, take the following steps.
 You should either be logged in as root, or precede each of the commands with sudo.
 >$ make
 >$ make install
+
 In order to use rdchord and the rdkit.* functions, you must have the rdkit/python scripting language installed.
 There is documentation about how to do this at http://rdkit.org/
 There may also be synatpics packages (Ubuntu/Debian) or rpm packages (Redhat/CentOS/Fedora/SuSE) to make rdkit installation easier.
