@@ -41,8 +41,8 @@ $ psql your-db
 <br>and get the result
 <br>rdchord=# select rdkit.cansmiles(rdkit.rdmol('c1ccccc1C(=O)NC'));
 >     cansmiles
- -----------------
-  CNC(=O)c1ccccc1
- (1 row)
+> -----------------
+>  CNC(=O)c1ccccc1
+> (1 row)
 
 
