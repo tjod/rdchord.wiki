@@ -1,4 +1,8 @@
-These are the public functions that are part of rchord
+These are the public functions that are part of rchord  and typically reside in the public schema.
+They are called as in this example:
+```
+Select amw('BrCOCc1ccc(F)cc1');
+```
 
  Functions     | Returns          | Input arguments      | Description
 ---------------|------------------|----------------------|---------------
