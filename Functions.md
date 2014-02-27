@@ -1,5 +1,5 @@
 There are two set of functions that make up the rdchord extension.  The first set uses rdkit
-to process structures, create fingerprints, output molfiles, etc.  These [rdkit functions](rdkit Functions) typically reside in the rdkit schema.  Users are encouraged to read and extend these functions, although it requires an understanding of rdkit.
+to process structures, create fingerprints, output molfiles, etc.  These [rdkit functions](rdkit Functions) typically reside in the rdkit schema.  Users are encouraged to read and extend these functions, although that requires an understanding of rdkit.
 
 The other [public functions](public Functions) resides in the public schema.  The functions in the public schema use algorithms not related to those in rdkit, although they
 use rdkit to process smiles or rdmol input.  The public functions use public tables to compute, for example [average molecular weight](average molecular weight), [topological surface area](topological surface area) or [logP](logP).  Other public functions compute standard similarity metrics, such as Tanimoto or Tversky similarity using fingerprints stored as bit strings.  Users are encouraged to read and extend these functions for their own purposes.
