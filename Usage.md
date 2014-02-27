@@ -19,6 +19,7 @@ rdchord=> With test as ( Select rdkit.rdmol('O=CCc1ccccc1C') )
 (1 row)
 
 ```
+A complete list of [rdkit.* functions](Functions) is available.
 
 ###Create rdmol and fingerprint columns in your structure table
 A specific column is required in any table that is intended for use with rdchord.  This is
