@@ -1,4 +1,4 @@
-rdchord requires the following:
+The rdchord extensions requires the following:
 
 A linux system running
 * [PostgreSQL 9](http://www.postgresql.org/) with [plpython](http://www.postgresql.org/docs/9.2/static/plpython.html) installed
@@ -8,4 +8,4 @@ There is documentation about how to do this at http://rdkit.org/.
 There may also be synatpics packages (Ubuntu/Debian) or rpm packages (Redhat/CentOS/Fedora/SuSE) to make rdkit installation easier.
 * superuser is, most likely, required to modify some postgres and python system files.
 
-rdchord should work on windows or osx systems that have postgreSQL, rdkit and python installed, but this has not been tested.
+The rdchord extensions should work on windows or osx systems that have postgreSQL, rdkit and python installed, but this has not been tested.
