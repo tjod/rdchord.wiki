@@ -5,12 +5,14 @@ processing.
 ###Create rdmol column on your structure table
 A specific column is required in any table that is intended for use with rdchord.  This is
 simply a column of the [bytea](http://www.postgresql.org/docs/9.2/static/datatype-binary.html) type.
+Fingerprints use the [varbit](http://www.postgresql.org/docs/9.2/static/datatype-bit.html) data type.
 The rdkit.smiles_to_rdmol or rdkit.molfile_to_rdmol functions can be used to populate these columns.
-For example, suppose you have a table, structures, containing smiles and molid for your structures.
-The following will create and populate a table of rdmols.
+For example, suppose you have a table, structures, containing smiles and structure_id for your structures.
+The following will create and populate a table of rdmols and fingerprints.
 ```
-Create Table rdstructures (molid integer References structure (molid) , rdmol bytea);
-Insert Into rdstructures (molid, rdmol) Select molid, rdkit.smiles_to_rdmol(smiles) From structure;
+Create Table rdstructures (structure_id integer References structure (structure_id) , rdmol bytea, fp varbit);
+Insert Into rdstructures (structure_id, rdmol) Select structure_id, rdkit.smiles_to_rdmol(smiles) From structure;
+Update rdstructures Set fp=rdkit.fp(rdmol);
 ```
 
 
