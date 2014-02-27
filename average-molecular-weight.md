@@ -11,4 +11,4 @@ Select sum(atomic_weight*rdkit.count_matches(rdkit.rdmol('BrCOCc1ccc(F)cc1'),ato
 
 One possible change to this function would be to modify the amw table to reflect other average atomic weights that might be needed, for example when new values become available, or if you are planning to collect samples from another planet with different average molecular weights.
 
-It should also be clear how this function could be modified to compute an exact molecular mass by using a table of exact atomic weights.  This would be useful for projects involving mass spectroscopy, for example.
+It should also be clear how this function could be modified to compute an exact molecular mass by using a table of exact atomic masses.  This would be useful for projects involving mass spectroscopy, for example.
