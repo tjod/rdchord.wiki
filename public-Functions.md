@@ -4,7 +4,7 @@ These are the public functions that are part of rchord
 ---------------|------------------|----------------------|---------------
  amw           | numeric          | bytea                | average molecular weight of rdmol
  amw           | numeric          | text                 | average molecular weight of smiles
- andsum        | bit              | bit                  | 
+ andsum        | bit              | bit                  | aggregate function to sum(and) bits
  bit_array     | integer[]        | b bit                | array of bits that are set in input bitstring
  bit_contains  | boolean          | bit, bit             | does first bitstring have all bits of second set?
  bit_density   | real             | bit                  | useful for analysis of fingerprints
