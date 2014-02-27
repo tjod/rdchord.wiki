@@ -1,7 +1,7 @@
 These are the functions that comprise the rdchord extension to PostgreSQL.  They
 typically reside in the rdkit schema and are called as in this example:
 ```
-Select rdkit.valid('BrCOCc1ccc(F)cc1');
+Select rdkit.smiles_to_molfile('BrCOCc1ccc(F)cc1');
 ```
 
 
