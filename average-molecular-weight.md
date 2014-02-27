@@ -1,7 +1,8 @@
 The public amw function computes the average molecular weight for an input molecule.  It uses a
 table of average atomic weights.  The function consists solely of the following SQL statement:
-```Select sum(atomic_weight*rdkit.count_matches(rdkit.rdmol('BrCOCc1ccc(F)cc1'),atomic_smarts))
-   from amw;
+
+```
+Select sum(atomic_weight*rdkit.count_matches(rdkit.rdmol('BrCOCc1ccc(F)cc1'),atomic_smarts)) from amw;
 ```
 
 1. The rdkit.rdmol call parses the input smiles into a rdmol
