@@ -6,3 +6,4 @@ A linux system running
 <br>In order to use rdchord and the rdkit.* functions, you must have the rdkit/python scripting language installed.
 There is documentation about how to do this at http://rdkit.org/.
 There may also be synatpics packages (Ubuntu/Debian) or rpm packages (Redhat/CentOS/Fedora/SuSE) to make rdkit installation easier.
+* superuser is, most likely, required to modify some postgres and python system files.
