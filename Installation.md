@@ -17,10 +17,10 @@ Futher, the values for PYTHONPATH and LD_LIBRARY_PATH will likely be different,
 depending on where you installed rdkit.
 
 For example:
->$ cat >> /etc/postgresql/9.2/main/environment
->PYTHONPATH = '/home/tj/RDKit/rdkit-code'
->LD_LIBRARY_PATH = '/home/tj/RDKit/rdkit-code/lib'
->^D
+> $ cat >> /etc/postgresql/9.2/main/environment
+> PYTHONPATH = '/home/tj/RDKit/rdkit-code'
+> LD_LIBRARY_PATH = '/home/tj/RDKit/rdkit-code/lib'
+> ^D
 
 Next, install the rdkit.* SQL functions into a new database (e.g. rdchord)
 You must also have the plpythonu language available in your installed postgres.
