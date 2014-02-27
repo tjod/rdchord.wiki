@@ -1,2 +1,3 @@
 There are two set of functions that make up the rdchord extension.  The first set uses rdkit
-to process structures, create fingerprints, output molfiles, etc.  These [rdkit functions](rdkit Functions) typically reside in the rdkit schema.  The other [public functions](public Functions) resides in the public schema.
+to process structures, create fingerprints, output molfiles, etc.  These [rdkit functions](rdkit Functions) typically reside in the rdkit schema.  The other [public functions](public Functions) resides in the public schema.  The functions in the public schema use algorithms not related to those in rdkit, although they
+use rdkit to process smiles or rdmol input.  The public functions use public tables to compute, for example [average molecular weight](average molecular weight), [topological surface area](topological surface area) or [logP](logP).
