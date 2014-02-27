@@ -7,7 +7,7 @@ A specific column is required in any table that is intended for use with rdchord
 simply a column of the [bytea](http://www.postgresql.org/docs/9.2/static/datatype-binary.html) type.
 The rdkit.smiles_to_rdmol or rdkit.molfile_to_rdmol functions can be used to populate these columns.
 For example, suppose you have a table, structures, containing smiles and molid for your structures.
-The following will create a table of rdmols.
+The following will create and populate a table of rdmols.
 ```
 Create Table rdstructures (molid integer References structure (molid) , rdmol bytea);
 Insert Into rdstructures (molid, rdmol) Select molid, rdkit.smiles_to_rdmol(smiles) From structure;
