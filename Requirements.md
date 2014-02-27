@@ -7,3 +7,5 @@ A linux system running
 There is documentation about how to do this at http://rdkit.org/.
 There may also be synatpics packages (Ubuntu/Debian) or rpm packages (Redhat/CentOS/Fedora/SuSE) to make rdkit installation easier.
 * superuser is, most likely, required to modify some postgres and python system files.
+
+rdchord should work on windows or osx systems with postgreSQL, rdkit and python, but this has not been tested.
