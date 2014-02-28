@@ -1,0 +1,9 @@
+The public glogp function computes the octanol/water (logp) partition coefficient for an input molecule.
+It uses a table of coefficients and atomic smarts pattens.  The function consists solely of the following SQL statement:
+
+```
+Select sum(ç*rdkit.count_matches($1,smarts)) from glogp;
+```
+
+1. The rdkit.count matches uses the smarts column of the glogp table to return how many of each type of atom occurs in the structure.
+2. The (built-in)sum aggregate function sums up the values stored in the coefficient column of the tpsa table.
