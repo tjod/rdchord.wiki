@@ -1,4 +1,4 @@
-These are the public functions that are part of rchord  and typically reside in the public schema.
+These are the openchord functions that are part of openchord and typically reside in the oc schema.
 They are called as in this example:
 ```
 Select amw('BrCOCc1ccc(F)cc1');
