@@ -1,7 +1,9 @@
 These are the openchord functions that are part of openchord and typically reside in the oc schema.
-They are called as in this example:
+They are called as in these examples:
 ```
 Select oc.amw('BrCOCc1ccc(F)cc1');
+Select oc.public166keys('BrCOCc1ccc(F)cc1');
+Select oc.similarity(rd.rdmol('BrCOCc1ccc(F)cc1'), rd.rdmol('c1ccccc1'));
 ```
 
  Functions     | Returns          | Input arguments      | Description
