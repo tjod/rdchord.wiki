@@ -21,7 +21,7 @@ Select amw('BrCOCc1ccc(F)cc1');
  hex           | text             | bit                  | hexadecimal representation of bit string
  isbit_set     | boolean          | bit, integer         | is Nth bit set?
  nbits_set     | integer          | bit                  | number of bits set
- orsum         | bit              | bit                  | 
+ orsum         | bit              | bit                  | aggregate function to sum(or) bits
  public166fp   | bit              | bytea                | public 166 fragment keys of input binary molecule
  public166keys | integer[]        | bytea                | public 166 fragment keys of input binary molecule
  public166keys | integer[]        | text                 | public 166 fragment keys of smiles
