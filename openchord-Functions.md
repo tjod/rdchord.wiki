@@ -1,7 +1,7 @@
 These are the openchord functions that are part of openchord and typically reside in the oc schema.
 They are called as in this example:
 ```
-Select amw('BrCOCc1ccc(F)cc1');
+Select oc.amw('BrCOCc1ccc(F)cc1');
 ```
 
  Functions     | Returns          | Input arguments      | Description
