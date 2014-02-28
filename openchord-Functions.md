@@ -15,20 +15,21 @@ Select amw('BrCOCc1ccc(F)cc1');
  bit_set       | bit              | bit, integer         | set Nth bit
  contains      | boolean          | bit, bit             | sql equivalent of bit_contains for fixed lengths
  euclid        | real             | bit, bit             | standard euclid similarity of fingerprints
- glogp         | numeric          | bytea                | glogP using gNova fragments
- glogp         | numeric          | text                 | glogP using gNova fragments
+ glogp         | numeric          | bytea                | glogP using gNova fragments of input rdmol
+ glogp         | numeric          | text                 | glogP using gNova fragments of input smiles
  hamming       | real             | bit, bit             | standard hamming similarity of fingerprints
  hex           | text             | bit                  | hexadecimal representation of bit string
  isbit_set     | boolean          | bit, integer         | is Nth bit set?
  nbits_set     | integer          | bit                  | number of bits set
  orsum         | bit              | bit                  | aggregate function to sum(or) bits
- public166fp   | bit              | bytea                | public 166 fragment keys of input binary molecule
- public166keys | integer[]        | bytea                | public 166 fragment keys of input binary molecule
- public166keys | integer[]        | text                 | public 166 fragment keys of smiles
+ public166fp   | bit              | bytea                | public 166 fragment keys of input rdmol
+ public166fp   | bit              | text                 | public 166 fragment keys of input smiles
+ public166keys | integer[]        | bytea                | public 166 fragment keys of input rdmol
+ public166keys | integer[]        | text                 | public 166 fragment keys of input smiles
  similarity    | real             | bit, bit             | standard dice similarity of fingerprints
  similarity    | real             | bytea, bytea         | standard dice similarity of rdmol using public166key
  similarity    | real             | text, text           | standard dice similarity of smiles using public166key
  tanimoto      | real             | bit, bit             | standard tanimoto similarity of fingerprints 
- tpsa          | numeric          | bytea                | polar surface area of smiles, by Ertl's method
+ tpsa          | numeric          | bytea                | polar surface area of rdmol, by Ertl's method
  tpsa          | numeric          | text                 | polar surface area of smiles, by Ertl's method
  tversky       | real             | bit, bit, real, real | standard tversky similarity of fingerprints
