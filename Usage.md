@@ -42,5 +42,5 @@ Once the rdmol and fp columns are populated in a table, super-structure (or sub-
 ```
 Select count(*) from rdstructures where 
  rdkit.contains(fp, rdkit.fp('c1ccccc1C(=O)NC')) and
- rdkit.matches(rdmol, 'c1ccccc1C(=O)NC');
+ rdkit.matches(rdmol,        'c1ccccc1C(=O)NC');
 ```
