@@ -40,7 +40,7 @@ Update rdstructures Set fp=rdkit.fp(rdmol);
 ###Super-structure searching
 Once the rdmol and fp columns are populated in a table, super-structure (or sub-struture) searching can be efficiently done.  The fp column is used to quickly filter out structures that cannot match.  Then the rdmol column is used in the match function.  Here is an example:
 ```
-Select count(*) from rdstructures where 
- rdkit.contains(fp, rdkit.fp('c1ccccc1C(=O)NC')) and
+Select Count(*) From rdstructures Where 
+ rdkit.contains(fp, rdkit.fp('c1ccccc1C(=O)NC')) And
  rdkit.matches(rdmol,        'c1ccccc1C(=O)NC');
 ```
