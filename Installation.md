@@ -4,7 +4,7 @@ You should either be logged in as root, or precede each of the commands with sud
 $ make
 $ make install
 ```
-In order to use rdchord and the rdkit.* functions, you must have the rdkit/python scripting language installed.
+In order to use rdchord and the rd.* functions, you must have the rdkit/python scripting language installed.
 There is documentation about how to do this at http://rdkit.org/
 There may also be synatpics packages (Ubuntu/Debian) or rpm packages (Redhat/CentOS/Fedora/SuSE) to make rdkit installation easier.
 
@@ -25,18 +25,18 @@ PYTHONPATH = '/home/tj/RDKit/rdkit-code'
 LD_LIBRARY_PATH = '/home/tj/RDKit/rdkit-code/lib'
 ^D
 ```
-Next, install the rdkit.* SQL functions into a new database (e.g. rdchord)
+Next, install the rd.* SQL functions into a new database (e.g. rdchord)
 You must also have the plpythonu language available in your installed postgres.
 There are synaptics and rpm packages for this,
 or if you compile postgres yourself, use the --with-python option.
 ```
 $ bash makedb
 ```
-will create a database called rdchord and install the rdkit.* SQL functions there.
+will create a database called rdchord and install the rd.* SQL functions there.
 If the following works, success!
 ```
 $ psql rdchord
-rdchord=# select rdkit.cansmiles(rdkit.rdmol('c1ccccc1C(=O)NC'));
+rdchord=# select rd.cansmiles(rd.rdmol('c1ccccc1C(=O)NC'));
      cansmiles
  -----------------
   CNC(=O)c1ccccc1
@@ -46,7 +46,7 @@ You can install the functions into an existing database (your-db).
 ```
 $ bash installdb your-db
 ```
-Now, you should be able to connect to rdchord or your-db with the rdkit.*
+Now, you should be able to connect to rdchord or your-db with the rd.*
 extension functions installed.
 You can learn more about how to [use](Usage) these functions.
 
