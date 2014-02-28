@@ -31,4 +31,4 @@ Select amw('BrCOCc1ccc(F)cc1');
  tanimoto      | real             | bit, bit             | standard tanimoto similarity of fingerprints 
  tpsa          | numeric          | bytea                | polar surface area of smiles, by Ertl's method
  tpsa          | numeric          | text                 | polar surface area of smiles, by Ertl's method
- tversky       | real             | bit, bit, real, real | standard tversk
+ tversky       | real             | bit, bit, real, real | standard tversky similarity of fingerprints
