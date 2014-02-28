@@ -7,3 +7,6 @@ Select sum(coefficient*rdkit.count_matches($1,smarts)) from glogp;
 
 1. The rdkit.count matches uses the smarts column of the glogp table to return how many of each type of atom occurs in the structure.
 2. The (built-in)sum aggregate function sums up the values stored in the coefficient column of the tpsa table.
+
+This method is similar to other atom-based logP calculation methods.  It would be possible to construct a different glogp table, for example alogp based that used a different set of smarts to define the atom types
+and the appropriate corresponding coefficients.
