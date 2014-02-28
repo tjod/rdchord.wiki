@@ -9,4 +9,4 @@ Select sum(atom_psa*rdkit.count_matches($1,smarts)) from tpsa;
 2. The (built-in)sum aggregate function sums up the atomic areas stored in the atom_psa column of the tpsa table.
 
 For description of the methodology see:
-P. Ertl, B. Rohde, P. Selzer, _Fast Calculation of Molecular Polar Surface Area as a Sum of Fragment-based Contributions and Its Application to the Prediction of Drug Transport Properties_, J.Med.Chem. 43, 3714-3717, 2000
+P. Ertl, B. Rohde, P. Selzer, _Fast Calculation of Molecular Polar Surface Area as a Sum of Fragment-based Contributions and Its Application to the Prediction of Drug Transport Properties_, <ul>J.Med.Chem.</ul> 43, 3714-3717, 2000
