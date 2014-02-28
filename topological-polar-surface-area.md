@@ -2,10 +2,10 @@ The public tpsa function computes the topological polar surface area for an inpu
 table of atomic surface areas and atomic smarts pattens.  The function consists solely of the following SQL statement:
 
 ```
-Select sum(atom_psa*rdkit.count_matches($1,smarts)) from tpsa;
+Select sum(atom_psa*rd.count_matches($1,smarts)) from tpsa;
 ```
 
-1. The rdkit.count matches uses the atomic_smarts column of the tpsa table to return how many of each type of atom occurs in the structure.
+1. The rd.count matches uses the atomic_smarts column of the tpsa table to return how many of each type of atom occurs in the structure.
 2. The (built-in)sum aggregate function sums up the atomic areas stored in the atom_psa column of the tpsa table.
 
 For description of the methodology see:
