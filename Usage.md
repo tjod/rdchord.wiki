@@ -37,7 +37,10 @@ Insert Into rdstructures (structure_id, rdmol) Select structure_id, rdkit.smiles
 Update rdstructures Set fp=rdkit.fp(rdmol);
 ```
 
-
-
-
- Super-structure searching
+###Super-structure searching
+Once the rdmol and fp columns are populated in a table, super-structure (or sub-struture) searching can be efficiently done.  The fp column is used to quickly filter out structures that cannot match.  The the rdmol column is used in the slower match function.  Here is an example:
+```
+Select count(*) from rdstructures where 
+ rdkit.contains(fp, rdkit.fp('c1ccccc1C(=O)NC')) and
+ rdkit.matches(rdmol, 'c1ccccc1C(=O)NC');
+```
