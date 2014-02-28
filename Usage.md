@@ -23,10 +23,13 @@ A complete list of [rdkit.* functions](Functions) is available.
 
 ###Create rdmol and fingerprint columns in your structure table
 A specific column is required in any table that is intended for use with rdchord.  This is
-simply a column of the [bytea](http://www.postgresql.org/docs/9.2/static/datatype-binary.html) type.
-Fingerprints use the [varbit](http://www.postgresql.org/docs/9.2/static/datatype-bit.html) data type.
-The rdkit.smiles_to_rdmol or rdkit.molfile_to_rdmol functions can be used to populate these columns.
-For example, suppose you have a table, structures, containing smiles and structure_id for your structures.
+simply a column of the [bytea](http://www.postgresql.org/docs/9.2/static/datatype-binary.html) type
+and will be named rdmol in these examples.
+Fingerprint columns use the [varbit](http://www.postgresql.org/docs/9.2/static/datatype-bit.html) data type
+are will be named fp in these examples.
+The rdkit.smiles_to_rdmol or rdkit.molfile_to_rdmol functions can be used to populate rdmol columns.
+The rdkit.fp functions is used to populate fp columns.
+For example, suppose you have a table named structures, containing smiles and structure_id for your structures.
 The following will create and populate a table of rdmols and fingerprints.
 ```
 Create Table rdstructures (structure_id integer References structure (structure_id) , rdmol bytea, fp varbit);
