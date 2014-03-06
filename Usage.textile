@@ -21,7 +21,7 @@ rdchord=> With test as ( Select rd.rdmol('O=CCc1ccccc1C') )
 ```
 A complete list of [rd.* functions](Functions) is available.
 
-###Create rdmol and fingerprint columns in your structure table
+###Create rdmol and fingerprint columns in your structure tables
 A specific column is required in any table that is intended for use with rdchord.  This is
 simply a column of the [bytea](http://www.postgresql.org/docs/9.2/static/datatype-binary.html) type
 and will be named rdmol in these examples.
