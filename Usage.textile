@@ -1,7 +1,8 @@
 There are many ways of using rdchord within PostgreSQL.  Most of them require a
 bit of processing of chemical structure data to pre-compute molecule objects
 and fingerprints.  This will enable all the [rdchord functionality](Functions) and speed up
-processing.
+processing.  But first, here are some simple examples that work without any tables of structures,
+once the rd.* extension functions are installed.
 ###Simple use of functions
 Once the rd.* extension functions are installed, the following commands may help
 you familiarize yourself with the functions.  
