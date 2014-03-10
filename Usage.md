@@ -33,7 +33,7 @@ The rd.fp functions is used to populate fp columns.
 For example, suppose you have a table named structures, containing smiles and structure_id for your structures.
 The following will create and populate a table of rdmols and fingerprints.
 ```
-Create Table rdstructures (structure_id integer References structure (structure_id) , rdmol bytea, fp varbit);
+Create Table rdstructures (structure_id integer, rdmol bytea, fp varbit);
 Insert Into rdstructures (structure_id, rdmol) Select structure_id, rd.smiles_to_rdmol(smiles) From structure;
 Update rdstructures Set fp=rd.fp(rdmol);
 ```
