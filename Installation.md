@@ -48,8 +48,6 @@ otherwise login as a privileged postgres user or do something like this
 $ sudo -u postgres bash installdb rdchord
 ```
 Now, test the new rd.* functions, for example
-
-If the following works, success!
 ```
 $ psql rdchord
 rdchord=# select rd.cansmiles(rd.rdmol('c1ccccc1C(=O)NC'));
