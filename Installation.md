@@ -30,9 +30,9 @@ You must also have the plpythonu language available in your installed postgres.
 There are synaptics and rpm packages for this,
 or if you compile postgres yourself, use the --with-python option.
 ```
-$ bash makedb
+$ createdb rdchord
 ```
-will create a database called rdchord and install the rd.* SQL functions there.
+will create a database called rdchord .
 If the following works, success!
 ```
 $ psql rdchord
