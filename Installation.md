@@ -33,6 +33,22 @@ or if you compile postgres yourself, use the --with-python option.
 $ createdb rdchord
 ```
 will create a database called rdchord .
+
+To install the functions,
+you must have the plpythonu language available in your installed postgres.
+There are synaptics and rpm packages for this,
+or if you compile postgres yourself, use the --with-python option.
+You must also have administrator privileges for postgres to do this install.
+If your username has enough postgres privilege
+```
+$ bash installdb rdchord
+```
+otherwise login as a privileged postgres user or do something like this
+```
+$ sudo -u postgres bash installdb rdchord
+```
+Now, test the new rd.* functions, for example
+
 If the following works, success!
 ```
 $ psql rdchord
