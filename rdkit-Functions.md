@@ -31,7 +31,7 @@ Function            | Returns                    | Input Arguments              
  maccskeys          | integer[]                  | rdmol bytea                                           | 
  matches            | boolean                    | rdmol bytea, sma text                                 | return true if input binary rdmol in arg#1 matches input smarts in arg#2 molfile            | text                       | rdmol bytea                                           | return molfile converted from input binary rdmol
 mcs | bytea[] | text | return SMARTS representing maximum common substructure of input array of binary rdmols
-mcs | bytea | text | return SMARTS representing maximum common substructure of input aggregate of binary rdmols
+mcs (_aggregate_) | bytea | text | return SMARTS representing maximum common substructure of input _**aggregate**_ of binary rdmols
 molfile_properties | SETOF rd.named_property | mb text                                               | return all named_property data type from input molfile containing name/value pairs molfile_property   | text                       | mb text, pname text                                   | return value of named property from input molfile containing name/value pairs molfile_to_rdmol   | bytea                      | mb text                                               | return binary rdmol from input molblock
  molfile_to_smiles  | text                       | mb text                                               | return smiles from input molfile
  num_atoms          | integer                    | rdmol bytea                                           | return number of atoms in input binary rdmol
