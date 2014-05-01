@@ -36,7 +36,9 @@ molfile_properties | SETOF rd.named_property | mb text                          
  molfile_to_smiles  | text                       | mb text                                               | return smiles from input molfile
  num_atoms          | integer                    | rdmol bytea                                           | return number of atoms in input binary rdmol
  rdmol              | bytea                      | smi text                                              | return binary rdmol from input smiles
- smarts             | SETOF text                 | sma text                                              | return table of smarts in buffer
+rmsd | double | probe bytea, ref bytea | return root mean squared difference between atoms' coordinates in probe and reference input binary rdmols, matching atom pairs found after maximum common substructure analysis
+rmsd | double | probe bytea, ref bytea, prbatoms integer[], refatoms integer[] | return root mean squared difference between atoms' coordinates in probe and reference input binary rdmols, matching only corresponding atoms specified in input arrays of atom numbers 
+smarts             | SETOF text                 | sma text                                              | return table of smarts in buffer
  smiles             | SETOF text                 | smi text                                              | return table of smiles in buffer
  smiles_to_bond_set | SETOF integer[]            | rdmol bytea                                           | return table of bonds (atom,atom,bond order) of input binary rdmol
  smiles_to_bonds    | integer[]                  | rdmol bytea                                           | return array of bonds (atom,atom,bond order) of input binary rdmol
