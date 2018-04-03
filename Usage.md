@@ -3,7 +3,7 @@ bit of processing of chemical structure data to pre-compute molecule objects
 and fingerprints.  This will enable all the [rdchord functionality](Functions) and speed up
 processing.  But first, here are some simple examples that work without any tables of structures,
 once the rd.* extension functions are installed.
-###Simple use of functions
+### Simple use of functions
 Once the rd.* extension functions are installed, the following commands may help
 you familiarize yourself with the functions.  
 ```
@@ -22,7 +22,7 @@ rdchord=> With test as ( Select rd.rdmol('O=CCc1ccccc1C') )
 ```
 A complete list of [functions](Functions) is available.
 
-###Create rdmol and fingerprint columns in your structure tables
+### Create rdmol and fingerprint columns in your structure tables
 A specific column is required in any table that is intended for use with rdchord.  This is
 simply a column of the [bytea](http://www.postgresql.org/docs/9.2/static/datatype-binary.html) type
 and will be named rdmol in these examples.
@@ -38,7 +38,7 @@ Insert Into rdstructures (structure_id, rdmol) Select structure_id, rd.smiles_to
 Update rdstructures Set fp=rd.fp(rdmol);
 ```
 
-###Super-structure searching
+### Super-structure searching
 Once the rdmol and fp columns are populated in a table, super-structure (or sub-struture) searching can be efficiently done.  The fp column is used to quickly filter out structures that cannot match.  Then the rdmol column is used in the match function.  Here is an example:
 ```
 Select Count(*) From rdstructures Where 
