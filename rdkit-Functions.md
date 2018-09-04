@@ -45,7 +45,7 @@ smarts | SETOF text | sma text | return table of smarts in buffer
  smiles_to_molfile | text | smi text | return molfile from input smiles
  smiles_to_rdmol | bytea | smi text | return binary rdmol from input smiles
  smiles_to_symbols | text[] | rdmol bytea | return arrary of atomic symbols of input binary rdmol
- svg | text | rdmol bytea, width integer, height integer, kekulize boolean, adjust boolean | return SVG drawing of input binary rdmol, optional Kekulize, optional adjust size
+ svg | text | rdmol bytea, width integer, height integer, matchmol bytea, kekulize boolean, adjust boolean, orient boolean, highlight boolean | return SVG drawing of input binary rdmol, width, height, substructure match (null OK), Kekulize, adjust width/height, orient like substructure, highlight substructure
 svg | text | rdmol bytea, width integer, height integer | return SVG drawing of input binary rdmol
  valid | boolean | smi text | return true if input smiles is valid
  version | text| | version of rdkit                                                                       
