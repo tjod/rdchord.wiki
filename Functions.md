@@ -1,5 +1,5 @@
 There are two set of functions that make up the rdchord extension.  The first set uses rdkit
-to process structures, create fingerprints, output molfiles, etc.  These [rdchord functions](rdchord_Functions) typically reside in the rd schema.  Users are encouraged to read and extend these functions, although that requires an understanding of rdkit.
+to process structures, create fingerprints, output molfiles, etc.  These [rdchord functions](rdchord-Functions) typically reside in the rd schema.  Users are encouraged to read and extend these functions, although that requires an understanding of rdkit.
 
-The other [openchord functions](openchord_Functions) resides in the oc schema.  The functions in the oc schema use algorithms not related to those in rdkit, although they
+The other [openchord functions](openchord-Functions) resides in the oc schema.  The functions in the oc schema use algorithms not related to those in rdkit, although they
 use rdkit to process smiles or rdmol input.  The oc functions use oc tables to compute, for example [average molecular weight](average_molecular_weight), [topological polar surface area](topological_polar_surface_area) or [logP](logP).  Other oc functions compute standard similarity metrics, such as Tanimoto or Tversky similarity using fingerprints stored as bit strings.  Users are encouraged to read and extend these functions for their own purposes.
